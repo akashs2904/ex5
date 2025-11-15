@@ -11,7 +11,7 @@ git init
 git add .
 git commit -m "init lab"
 git branch -M main
-git remote add origin https://github.com/<ex5>/python-ci-docker-lab.git
+git remote add origin https://github.com/ex5/python-ci-docker-lab.git
 git push -u origin main
 
 
